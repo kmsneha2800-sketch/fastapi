@@ -205,8 +205,107 @@
 # else:
 #     print("Invalid input")
 
-# loop - a block of code that is executed repeatedly until a certain condition is met. There are two types of loops in python: for loop and while loop.
-# for loop - a block of code that is executed repeatedly for a certain number of times. It is used to iterate over a sequence (list, tuple, string) or other iterable objects. 
-# The for loop in python is used to iterate over a sequence of elements. The syntax of the for loop is: for variable in sequence: block of code to be executed.
+# # loop - a block of code that is executed repeatedly until a certain condition is met. There are two types of loops in python: for loop and while loop.
+# # -- for loop --
+# # a block of code that is executed repeatedly for a certain number of times. It is used to iterate over a sequence (list, tuple, string) or other iterable objects. 
+# # The for loop in python is used to iterate over a sequence of elements. The syntax of the for loop is: for variable in sequence: block of code to be executed.
+# # iterator object in python type is - string,list,tuple,dict,set,range,enumerate,zip,map,filter,iter
 
-# iterator object in python type is - string,list,tuple,dict,set,range,enumerate,zip,map,filter,iter
+# # my_list = [1,2,3,4,5]
+# # sum_of_my_loop = 0
+# # for i in x:
+# #     sum_of_my_loop += i
+# # print(sum_of_my_loop) # 15
+
+# # days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+# # for day in days:
+# #     print(f"Happy {day}!")
+
+# # # -- while loop --
+# # # a while loop is a block of code that is executed repeatedly until a certain condition is met. The syntax of the while loop is: while condition: block of code to be executed.
+# # i = 0
+# # while i < 5:
+# #     i += 1
+# #     if i == 3:
+# #         continue # contionue satement skips the current iteration of the loop and moves on to the next iteration. It is used to skip certain iterations of a loop based on a condition.
+
+# #     if i == 4:
+# #         pass # pass statement is a null statement in python. It is used as a placeholder for future code. It does nothing when executed. It is used to create empty blocks of code.
+
+# #     if i == 5:
+# #         break # break statement is used to exit a loop prematurely. It is used to terminate the loop when a certain condition is met. It is used to exit a loop when a certain condition is met.
+# #     print(i)
+
+# # else:
+# #     print("i is no longer greater than 5")
+
+# ''' 
+# Loops Assignment
+# Given: my_list = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+# Create a while loop that prints all elements of the my_list variable 3 times.
+# When printing the elements, use a for loop to print the elements
+# However, if the element of the for loop is equal to Monday, continue without printing
+# '''
+# my_list = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+# i=0
+# while i<3:
+#     i = i+1
+#     for j in my_list:
+#         print(j)
+
+
+# for i in my_list:
+#     if i == 'Monday':
+#         continue
+#     print(i)
+
+# # ---Dictionary---
+# # # dictionary - a collection which is unordered, changeable and indexed. No duplicate members.
+# # # dictionary we declare using {} and key:value pairs. The keys are unique and the values can be of any data type. 
+# # # The keys are used to access the values in the dictionary. The values can be of any data type. 
+# # # The values can be a list, tuple, set, or another dictionary.
+
+# # family= {
+# #     "name":"sneha",
+# #     'age':26,
+# #     'city':'Dindigul'
+# # }
+# # # print(family)
+
+# # # for y in family.items():
+# # #     print(y)
+# # print(len(family))
+# # family1 = family.copy()
+# # family1.pop('city')
+# # print(family1)
+# # print(family1.get('name'))
+# # del family1
+# # print(family)
+# # print(family1)
+
+# """
+# my_vehicle = {
+#     "model": "Ford",
+#     "make": "Explorer",
+#     "year": 2018,
+#     "mileage": 40000
+# }
+# Create a for loop to print all keys and values
+# Create a new variable vehicle2, which is a copy of my_vehicle
+# Add a new key 'number_of_tires' to the vehicle2 variable that is equal to 4
+# Delete the mileage key and value from vehicle2
+# Print just the keys from vehicle2 """
+
+# my_vehicle = {
+#     "model": "Ford",
+#     "make": "Explorer",
+#     "year": 2018,
+#     "mileage": 40000
+# }
+# for x,y in my_vehicle.items():
+#     print(x,y)
+# my_vehicle2 = my_vehicle.copy()
+# my_vehicle2['number_of_tires'] = 4
+# print(my_vehicle2)
+# my_vehicle2.pop('mileage')
+# print(my_vehicle2)
